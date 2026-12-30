@@ -208,7 +208,7 @@ Customers complete checkout by sending their order to your WhatsApp number. The 
 - Order total in KSh
 - Customer name, phone, and delivery address
 
-Set `WHATSAPP_NUMBER` in `backend/.env` to your number (format: `2547XXXXXXXX`, no `+` or spaces).
+The destination number is `VITE_WHATSAPP_NUMBER` in `frontend/.env` (format: `2547XXXXXXXX`, no `+` or spaces; default `254701262699`, which is `0701262699`). It can also be set via the `WHATSAPP_NUMBER` variable in `backend/.env` as a fallback reference.
 
 ## License
 

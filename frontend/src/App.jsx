@@ -3,7 +3,7 @@ import { ArrowRight, LockKeyhole, Menu, Search, ShieldCheck, ShoppingBag, Trash2
 import './App.css'
 
 const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000' : '')
-const WHATSAPP_NUMBER = '254701262699'
+const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || '254701262699'
 const CURRENT_YEAR = new Date().getFullYear()
 
 const fallbackProducts = [
@@ -95,7 +95,7 @@ export default function App() {
 
   return (
     <>
-      <div className="announcement">Free delivery within Nairobi on orders over KSh 3,000</div>
+      <div className="announcement">DELIVERY NATIONWIDE</div>
       <header className="topbar">
         <button className="icon-button menu-button" onClick={() => setMenuOpen(true)} aria-label="Open menu"><Menu size={22} /></button>
         <a className="brand" href="/"><span>JIMNERA</span><small>COLLECTION</small></a>
