@@ -18,6 +18,7 @@ const validateRegistration = ({ name, email, password }) => {
   return null;
 };
 
+router.post("/register", (req, res, next) => process.env.ALLOW_REGISTRATION === "true" ? next() : res.status(403).json({ message: "Registration is closed" }));
 router.post("/register", async (req, res) => {
   if (mongoose.connection.readyState !== 1) {
     try {
