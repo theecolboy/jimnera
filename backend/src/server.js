@@ -16,7 +16,7 @@ if (!process.env.JWT_SECRET || process.env.JWT_SECRET === "replace_with_a_long_r
 const allowedOrigins = (process.env.FRONTEND_URL || "http://localhost:5173")
   .split(",")
   .map((origin) => origin.trim())
-  .concat(["http://localhost:5173", "http://127.0.0.1:5173"]);
+  .concat(["http://localhost:5173", "http://127.0.0.1:5173", "https://jimnera.onrender.com"]);
 
 app.use(cors({
   origin: (origin, callback) => {
