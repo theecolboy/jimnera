@@ -26,8 +26,13 @@ app.use(cors({
 }));
 app.use(express.json({ limit: "5mb" }));
 
-app.get("/", (req, res) => {
-  res.json({ store: "Jimnera Collection", message: "Online Store API is running!" });
+const dist = require("path").join(__dirname, "../../frontend/dist");
+app.use(express.static(dist));
+app.use((req, res, next) => {
+  if (req.method === "GET" && !req.path.startsWith("/api")) {
+    return res.sendFile(require("path").join(dist, "index.html"));
+  }
+  next();
 });
 
 app.use("/api/products", productRoutes);
