@@ -26,6 +26,7 @@ app.use(cors({
 }));
 app.use(express.json({ limit: "5mb" }));
 
+app.use("/.well-known", express.static(require("path").join(__dirname, "../../frontend/dist/.well-known")));
 const dist = require("path").join(__dirname, "../../frontend/dist");
 app.use(express.static(dist));
 app.use((req, res, next) => {

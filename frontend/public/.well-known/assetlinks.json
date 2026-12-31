@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.onrender.jimnera.twa",
+        "sha256_cert_fingerprints": ["C2:38:CF:3D:AF:1B:A5:B8:EE:28:B8:83:46:11:CA:74:2C:93:81:44:32:70:24:D8:12:F4:3E:90:D8:C8:A5:6B"]
+      }
+    }]
