@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { ArrowRight, LockKeyhole, Menu, Search, ShieldCheck, ShoppingBag, Trash2, Truck, X } from 'lucide-react'
 import './App.css'
 
-const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:5000' : '')
+const API_URL = import.meta.env.DEV ? 'http://localhost:5000' : ''
 const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || '254701262699'
 const CURRENT_YEAR = new Date().getFullYear()
 
